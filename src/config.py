@@ -2,6 +2,7 @@
 
 import configparser
 import os
+import urllib.parse
 from typing import Dict, Any
 
 DEFAULT_SECTION = "settings"
@@ -118,7 +119,9 @@ def _validate_repo_url(url: str, test_mode: bool) -> None:
     else:
         is_http = stripped.startswith(HTTP_PREFIX)
         is_https = stripped.startswith(HTTPS_PREFIX)
-        if not (is_http or is_https or os.path.exists(stripped)):
+        parsed = urllib.parse.urlparse(stripped)
+        valid_http = (is_http or is_https) and bool(parsed.netloc)
+        if not (valid_http or os.path.exists(stripped)):
             raise ConfigError(
                 "Параметр 'repo_url' должен быть валидным HTTP(S) URL "
                 "или путем к существующему файлу."

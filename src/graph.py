@@ -139,5 +139,6 @@ def build_dependency_graph(
         filter_substring=filter_substring,
     )
     ctx = DfsContext(graph, fetcher, max_depth)
-    _dfs_visit(root_package, START_DEPTH, ctx)
+    if not _is_filtered(root_package, filter_substring):
+        _dfs_visit(root_package, START_DEPTH, ctx)
     return graph

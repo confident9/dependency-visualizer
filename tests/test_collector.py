@@ -8,7 +8,9 @@ import unittest
 from src.collector import (
     CollectorError,
     DependencyInfo,
+    _matches_version_req,
     _parse_dependencies_payload,
+    _select_matching_version,
     format_direct_dependencies,
     get_direct_dependencies,
 )
@@ -107,6 +109,19 @@ class TestCollector(unittest.TestCase):
         """Проверка форматирования пустого списка зависимостей."""
         out = format_direct_dependencies("leaf", "1.0.0", [])
         self.assertIn("(зависимостей нет)", out)
+
+    def test_select_matching_version_caret(self) -> None:
+        """Проверка выбора версии пакета по SemVer-требованию."""
+        versions = [
+            {"num": "0.5.0", "yanked": False},
+            {"num": "0.4.9", "yanked": True},
+            {"num": "0.4.8", "yanked": False},
+            {"num": "0.4.3", "yanked": False},
+        ]
+        chosen = _select_matching_version(versions, "^0.4.3")
+        self.assertEqual(chosen, "0.4.8")
+        self.assertTrue(_matches_version_req("1.2.5", "^1.0.0"))
+        self.assertFalse(_matches_version_req("2.0.0", "^1.0.0"))
 
 
 if __name__ == "__main__":
