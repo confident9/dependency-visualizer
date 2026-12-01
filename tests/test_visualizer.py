@@ -3,8 +3,10 @@
 import os
 import tempfile
 import unittest
+from unittest.mock import patch
+
 from src.graph import DependencyGraph
-from src.visualizer import export_graph, generate_dot, generate_svg_text
+from src.visualizer import VisualizerError, export_graph, generate_dot
 
 EMPTY_SIZE = 0
 
@@ -20,7 +22,7 @@ def _make_sample_graph() -> DependencyGraph:
 
 
 class TestVisualizer(unittest.TestCase):
-    """Набор тестов для генератора DOT и SVG."""
+    """Набор тестов для генератора Graphviz DOT и экспорта SVG."""
 
     def test_generate_dot_structure(self) -> None:
         """Проверяет общую структуру сгенерированного DOT файла."""
@@ -34,32 +36,31 @@ class TestVisualizer(unittest.TestCase):
         self.assertIn('style="dashed"', dot)
         self.assertIn('label="cycle"', dot)
 
-    def test_generate_svg_text(self) -> None:
-        """Проверяет генерацию SVG разметки автономным генератором."""
-        graph = _make_sample_graph()
-        svg = generate_svg_text(graph)
-        self.assertTrue(svg.startswith("<svg"))
-        self.assertTrue(svg.strip().endswith("</svg>"))
-        self.assertIn("<rect", svg)
-        self.assertIn("<text", svg)
-        self.assertIn(">A<", svg)
-        self.assertIn(">B<", svg)
-        self.assertIn(">C<", svg)
-        self.assertIn('marker id="arrow"', svg)
-        self.assertIn('marker id="arrow-cycle"', svg)
-
     def test_export_graph_creates_files(self) -> None:
-        """Проверяет создание файлов DOT и SVG на диске."""
+        """Проверяет создание файлов DOT и SVG через Graphviz dot."""
         graph = _make_sample_graph()
         with tempfile.TemporaryDirectory() as tmp_dir:
             dot_path = os.path.join(tmp_dir, "graph.dot")
             svg_path = os.path.join(tmp_dir, "graph.svg")
             msg = export_graph(graph, svg_path, dot_path)
-            self.assertIn("Граф сохранен", msg)
+            self.assertIn("Graphviz dot", msg)
             self.assertTrue(os.path.exists(dot_path))
             self.assertTrue(os.path.exists(svg_path))
             self.assertGreater(os.path.getsize(dot_path), EMPTY_SIZE)
             self.assertGreater(os.path.getsize(svg_path), EMPTY_SIZE)
+            with open(svg_path, "r", encoding="utf-8") as file:
+                svg_content = file.read()
+                self.assertIn("<svg", svg_content)
+                self.assertIn("</svg>", svg_content)
+
+    def test_missing_dot_raises_error(self) -> None:
+        """Проверяет ошибку при отсутствии утилиты Graphviz dot."""
+        graph = _make_sample_graph()
+        with tempfile.TemporaryDirectory() as tmp_dir:
+            svg_path = os.path.join(tmp_dir, "graph.svg")
+            with patch("shutil.which", return_value=None):
+                with self.assertRaises(VisualizerError):
+                    export_graph(graph, svg_path)
 
 
 if __name__ == "__main__":

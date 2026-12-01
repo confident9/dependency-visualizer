@@ -6,10 +6,6 @@ EMPTY_LENGTH = 0
 START_DEPTH = 0
 
 
-class GraphCycleError(Exception):
-    """Исключение при обнаружении циклической зависимости."""
-
-
 class DependencyGraph:
     """Структура данных для хранения графа зависимостей."""
 
