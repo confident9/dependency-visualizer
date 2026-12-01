@@ -1,0 +1,27 @@
+digraph dependencies {
+    rankdir=TB;
+    node [shape=box, style="rounded,filled", fillcolor="#e8f0fe", fontname="sans-serif"];
+    edge [fontname="sans-serif", fontsize=10];
+    "serde_json" [fillcolor="#a8d5e5", style="rounded,filled,bold"];
+    "itoa";
+    "proc-macro2";
+    "quote";
+    "ryu";
+    "serde";
+    "serde_core";
+    "serde_derive";
+    "syn";
+    "unicode-ident";
+    "proc-macro2" -> "unicode-ident";
+    "quote" -> "proc-macro2";
+    "serde" -> "serde_core";
+    "serde_core" -> "serde_derive";
+    "serde_derive" -> "proc-macro2";
+    "serde_derive" -> "quote";
+    "serde_derive" -> "syn";
+    "serde_json" -> "itoa";
+    "serde_json" -> "ryu";
+    "serde_json" -> "serde";
+    "syn" -> "proc-macro2";
+    "syn" -> "unicode-ident";
+}
