@@ -119,13 +119,14 @@ def _render_svg_markers() -> str:
     """Генерирует SVG-определения наконечников стрелок."""
     return (
         "  <defs>\n"
-        '    <marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" '
-        'markerWidth="6" markerHeight="6" orient="auto-start-reverse">\n'
+        '    <marker id="arrow" viewBox="0 0 10 10"\n'
+        '            refX="10" refY="5" markerWidth="6"\n'
+        '            markerHeight="6" orient="auto-start-reverse">\n'
         '      <path d="M 0 0 L 10 5 L 0 10 z" fill="#333333" />\n'
         "    </marker>\n"
-        '    <marker id="arrow-cycle" viewBox="0 0 10 10" refX="10" '
-        'refY="5" markerWidth="6" markerHeight="6" '
-        'orient="auto-start-reverse">\n'
+        '    <marker id="arrow-cycle" viewBox="0 0 10 10"\n'
+        '            refX="10" refY="5" markerWidth="6"\n'
+        '            markerHeight="6" orient="auto-start-reverse">\n'
         '      <path d="M 0 0 L 10 5 L 0 10 z" fill="#d32f2f" />\n'
         "    </marker>\n"
         "  </defs>"
@@ -145,16 +146,17 @@ def _render_svg_nodes(
         stroke = "#1a73e8" if is_root else "#70757a"
         weight = "2" if is_root else "1"
         elements.append(
-            f'  <rect x="{x}" y="{y}" width="{BOX_WIDTH}" '
-            f'height="{BOX_HEIGHT}" rx="6" ry="6" fill="{fill}" '
-            f'stroke="{stroke}" stroke-width="{weight}" />'
+            f'  <rect x="{x}" y="{y}" width="{BOX_WIDTH}"\n'
+            f'        height="{BOX_HEIGHT}" rx="6" ry="6" '
+            f'fill="{fill}"\n'
+            f'        stroke="{stroke}" stroke-width="{weight}" />'
         )
         tx = x + BOX_WIDTH // HALF_DIVISOR
         ty = y + text_y_offset
         elements.append(
-            f'  <text x="{tx}" y="{ty}" font-family="sans-serif" '
-            f'font-size="12" text-anchor="middle" '
-            f'fill="#202124">{node}</text>'
+            f'  <text x="{tx}" y="{ty}" font-family="sans-serif"\n'
+            f'        font-size="12" text-anchor="middle"\n'
+            f'        fill="#202124">{node}</text>'
         )
     return elements
 
@@ -165,27 +167,30 @@ def _render_svg_edges(
     """Формирует SVG-элементы ребер графа со стрелками."""
     elements: List[str] = []
     half_w = BOX_WIDTH // HALF_DIVISOR
+    half_h = BOX_HEIGHT // HALF_DIVISOR
     for src in sorted(graph.adjacency.keys()):
         for dst in sorted(graph.adjacency[src]):
             sx, sy = coords.get(src, (OFFSET_X, OFFSET_Y))
             dx, dy = coords.get(dst, (OFFSET_X, OFFSET_Y))
-            is_cycle = (src, dst) in graph.cycles
-            if is_cycle:
+            if (src, dst) in graph.cycles:
                 cx1 = sx - CYCLE_CURVE_OFFSET
                 cy1 = (sy + dy) // HALF_DIVISOR
                 elements.append(
-                    f'  <path d="M {sx} {sy + BOX_HEIGHT // HALF_DIVISOR} '
-                    f'Q {cx1} {cy1} {dx} {dy + BOX_HEIGHT // HALF_DIVISOR}" '
-                    'fill="none" stroke="#d32f2f" stroke-width="1.5" '
-                    'stroke-dasharray="4,4" marker-end="url(#arrow-cycle)" />'
+                    f'  <path d="M {sx} {sy + half_h}\n'
+                    f'           Q {cx1} {cy1} {dx} {dy + half_h}"\n'
+                    '        fill="none" stroke="#d32f2f" '
+                    'stroke-width="1.5"\n'
+                    '        stroke-dasharray="4,4"\n'
+                    '        marker-end="url(#arrow-cycle)" />'
                 )
             else:
                 x1, y1 = sx + half_w, sy + BOX_HEIGHT
                 x2, y2 = dx + half_w, dy
                 elements.append(
-                    f'  <line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" '
-                    'stroke="#333333" stroke-width="1.5" '
-                    'marker-end="url(#arrow)" />'
+                    f'  <line x1="{x1}" y1="{y1}" '
+                    f'x2="{x2}" y2="{y2}"\n'
+                    '        stroke="#333333" stroke-width="1.5"\n'
+                    '        marker-end="url(#arrow)" />'
                 )
     return elements
 
