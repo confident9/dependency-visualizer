@@ -1,0 +1,866 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="9420" height="590" viewBox="0 0 9420 590">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10"
+            refX="10" refY="5" markerWidth="6"
+            markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#333333" />
+    </marker>
+    <marker id="arrow-cycle" viewBox="0 0 10 10"
+            refX="10" refY="5" markerWidth="6"
+            markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#d32f2f" />
+    </marker>
+  </defs>
+  <line x1="120" y1="270" x2="120" y2="320" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="120" y1="270" x2="800" y2="320" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="120" y1="180" x2="970" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="120" y1="180" x2="1140" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="120" y1="180" x2="1310" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="290" y1="180" x2="120" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="290" y1="180" x2="1140" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="290" y1="180" x2="1480" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="290" y1="180" x2="5390" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="290" y1="180" x2="7430" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="290" y1="180" x2="9130" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="460" y1="180" x2="290" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="460" y1="180" x2="630" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="460" y1="180" x2="1310" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="630" y1="180" x2="6070" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="630" y1="180" x2="6240" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="630" y1="180" x2="7600" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="630" y1="270" x2="1820" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="1140" y1="270" x2="120" y2="320" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="1140" y1="270" x2="1310" y2="320" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="1140" y1="180" x2="3180" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="1140" y1="180" x2="8960" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="1310" y1="270" x2="3350" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="120" y1="360" x2="800" y2="320" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="120" y1="360" x2="290" y2="410" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="1480" y1="270" x2="1140" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="1820" y1="270" x2="120" y2="320" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="2160" y1="270" x2="970" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="2160" y1="270" x2="3350" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="2330" y1="270" x2="290" y2="320" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="2500" y1="270" x2="290" y2="320" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="2500" y1="270" x2="630" y2="320" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="2500" y1="270" x2="5050" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="800" y1="360" x2="290" y2="410" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="970" y1="360" x2="1820" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="2670" y1="270" x2="460" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="2670" y1="270" x2="1140" y2="320" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="2670" y1="270" x2="3350" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="1140" y1="360" x2="3350" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="1310" y1="360" x2="800" y2="320" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="1480" y1="360" x2="970" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="3010" y1="270" x2="1650" y2="320" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="3010" y1="270" x2="3350" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="1650" y1="360" x2="460" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="1650" y1="360" x2="3350" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="3520" y1="270" x2="2670" y2="320" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="1820" y1="360" x2="970" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="1820" y1="360" x2="1820" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="4030" y1="270" x2="3350" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="4030" y1="270" x2="3860" y2="320" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="4030" y1="270" x2="8960" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="1310" y1="180" x2="460" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="1310" y1="180" x2="2160" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="1310" y1="180" x2="2670" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="1310" y1="180" x2="3010" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="1310" y1="180" x2="3350" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="1310" y1="180" x2="3690" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="1310" y1="180" x2="4030" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="1310" y1="180" x2="4200" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="1310" y1="180" x2="8620" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="1310" y1="180" x2="8960" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="4200" y1="270" x2="1480" y2="320" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="1650" y1="180" x2="3520" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="1650" y1="180" x2="4540" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="4540" y1="270" x2="970" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="4540" y1="270" x2="3350" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="4540" y1="270" x2="2330" y2="320" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="4540" y1="270" x2="3180" y2="320" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="4540" y1="270" x2="4200" y2="320" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="1820" y1="180" x2="290" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="1820" y1="180" x2="7430" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="4880" y1="270" x2="2160" y2="320" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="2160" y1="360" x2="120" y2="410" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="5220" y1="270" x2="3180" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="5220" y1="270" x2="2160" y2="140" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="5390" y1="270" x2="970" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="5390" y1="270" x2="1310" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="5390" y1="270" x2="1990" y2="320" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="5390" y1="270" x2="3690" y2="320" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="5560" y1="270" x2="800" y2="140" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="5560" y1="270" x2="800" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="5560" y1="270" x2="970" y2="140" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="5560" y1="270" x2="1990" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="5560" y1="270" x2="970" y2="320" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="5560" y1="270" x2="1820" y2="320" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="5560" y1="270" x2="3860" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="5560" y1="270" x2="1990" y2="140" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="5560" y1="270" x2="3010" y2="320" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="5560" y1="270" x2="3350" y2="320" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="5730" y1="270" x2="970" y2="140" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="5730" y1="270" x2="1990" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="5730" y1="270" x2="5560" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="6070" y1="270" x2="3520" y2="320" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="6240" y1="270" x2="6070" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="1990" y1="180" x2="6410" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="2330" y1="360" x2="460" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="2160" y1="180" x2="6580" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="2160" y1="180" x2="6750" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="120" y1="90" x2="120" y2="140" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="120" y1="90" x2="290" y2="140" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="120" y1="90" x2="460" y2="140" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="120" y1="90" x2="630" y2="140" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="120" y1="90" x2="800" y2="140" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="120" y1="90" x2="970" y2="140" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="120" y1="90" x2="1140" y2="140" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="120" y1="90" x2="1310" y2="140" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="120" y1="90" x2="1480" y2="140" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="120" y1="90" x2="1650" y2="140" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="120" y1="90" x2="1820" y2="140" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="120" y1="90" x2="1990" y2="140" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="120" y1="90" x2="2160" y2="140" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="120" y1="90" x2="2330" y2="140" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="120" y1="90" x2="2500" y2="140" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="120" y1="90" x2="2670" y2="140" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="120" y1="90" x2="2840" y2="140" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="120" y1="90" x2="3010" y2="140" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="120" y1="90" x2="3180" y2="140" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="120" y1="90" x2="3350" y2="140" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="120" y1="90" x2="3520" y2="140" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="120" y1="90" x2="3690" y2="140" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="120" y1="90" x2="3860" y2="140" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="120" y1="90" x2="4030" y2="140" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="120" y1="90" x2="4200" y2="140" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="2330" y1="180" x2="5220" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="2330" y1="180" x2="6070" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="2330" y1="180" x2="6240" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="2330" y1="180" x2="7600" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="2500" y1="360" x2="4030" y2="320" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="2500" y1="180" x2="6920" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="6920" y1="270" x2="2840" y2="320" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="2840" y1="360" x2="6070" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="2840" y1="360" x2="6240" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="2840" y1="360" x2="7600" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="2670" y1="180" x2="2840" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="2670" y1="180" x2="3860" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="2670" y1="180" x2="2500" y2="140" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="2670" y1="180" x2="6920" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="2670" y1="180" x2="9300" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="2840" y1="180" x2="970" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="2840" y1="180" x2="1310" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="2840" y1="180" x2="1820" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="3010" y1="360" x2="970" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="3010" y1="360" x2="1310" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="3010" y1="360" x2="1820" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="7260" y1="270" x2="3350" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="7260" y1="270" x2="8960" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="3350" y1="360" x2="460" y2="410" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="3350" y1="360" x2="630" y2="410" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="3350" y1="360" x2="800" y2="410" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="7600" y1="270" x2="6070" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="7600" y1="270" x2="3520" y2="320" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="3010" y1="180" x2="7770" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="7770" y1="270" x2="6070" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="7770" y1="270" x2="6240" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="7770" y1="270" x2="7600" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="3180" y1="180" x2="1650" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="3180" y1="180" x2="4370" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="3180" y1="180" x2="5900" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="3180" y1="180" x2="7940" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="3350" y1="180" x2="5050" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="3520" y1="180" x2="630" y2="140" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="3520" y1="180" x2="800" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="3520" y1="180" x2="970" y2="140" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="3520" y1="180" x2="1990" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="3520" y1="180" x2="2330" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="3520" y1="180" x2="2500" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="3520" y1="180" x2="3690" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="3520" y1="180" x2="1650" y2="140" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="3520" y1="180" x2="4710" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="3520" y1="180" x2="4880" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="3520" y1="180" x2="5050" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="3520" y1="180" x2="5560" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="3520" y1="180" x2="5730" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="3520" y1="180" x2="1990" y2="140" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="3520" y1="180" x2="7260" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="3520" y1="180" x2="3350" y2="140" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="3520" y1="180" x2="8110" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="3520" y1="180" x2="8790" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="8110" y1="270" x2="970" y2="140" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="8110" y1="270" x2="290" y2="320" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="8110" y1="270" x2="460" y2="320" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="8110" y1="270" x2="5050" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="8110" y1="270" x2="3350" y2="140" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="3690" y1="180" x2="2500" y2="140" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="3690" y1="180" x2="7090" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="3690" y1="180" x2="8280" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="3860" y1="180" x2="5050" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="3860" y1="180" x2="8450" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="4030" y1="180" x2="8450" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="630" y1="450" x2="120" y2="500" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="3690" y1="360" x2="120" y2="320" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="3690" y1="360" x2="7430" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="8620" y1="270" x2="2500" y2="320" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="8620" y1="270" x2="4030" y2="320" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="3860" y1="360" x2="970" y2="410" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="970" y1="450" x2="290" y2="500" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="4030" y1="360" x2="8960" y2="230" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <line x1="8960" y1="270" x2="4200" y2="320" stroke="#333333"
+        stroke-width="1.5" marker-end="url(#arrow)" />
+  <rect x="50" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="120" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">aead</text>
+  <rect x="50" y="140" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="120" y="164" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">aes</text>
+  <rect x="220" y="140" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="290" y="164" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">aes-gcm-siv</text>
+  <rect x="390" y="140" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="460" y="164" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">argon2</text>
+  <rect x="560" y="140" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="630" y="164" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">async-trait</text>
+  <rect x="730" y="140" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="800" y="164" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">base64</text>
+  <rect x="220" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="290" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">base64ct</text>
+  <rect x="390" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="460" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">bitflags</text>
+  <rect x="560" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="630" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">blake2</text>
+  <rect x="730" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="800" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">byteorder</text>
+  <rect x="900" y="140" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="970" y="164" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">bytes</text>
+  <rect x="900" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="970" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">cfg-if</text>
+  <rect x="1070" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="1140" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">cipher</text>
+  <rect x="1070" y="140" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="1140" y="164" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">colored</text>
+  <rect x="1240" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="1310" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">cpufeatures</text>
+  <rect x="50" y="320" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="120" y="344" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">crypto-common</text>
+  <rect x="1410" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="1480" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">ctr</text>
+  <rect x="1580" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="1650" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">deranged</text>
+  <rect x="1750" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="1820" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">digest</text>
+  <rect x="1920" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="1990" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">fallible-iterator</text>
+  <rect x="2090" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="2160" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">filetime</text>
+  <rect x="2260" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="2330" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">futures-channel</text>
+  <rect x="220" y="320" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="290" y="344" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">futures-core</text>
+  <rect x="390" y="320" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="460" y="344" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">futures-sink</text>
+  <rect x="560" y="320" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="630" y="344" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">futures-task</text>
+  <rect x="2430" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="2500" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">futures-util</text>
+  <rect x="730" y="320" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="800" y="344" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">generic-array</text>
+  <rect x="900" y="320" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="970" y="344" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">hmac</text>
+  <rect x="2600" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="2670" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">inotify</text>
+  <rect x="1070" y="320" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="1140" y="344" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">inotify-sys</text>
+  <rect x="1240" y="320" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="1310" y="344" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">inout</text>
+  <rect x="1410" y="320" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="1480" y="344" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">instant</text>
+  <rect x="2770" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="2840" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">itoa</text>
+  <rect x="2940" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="3010" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">kqueue</text>
+  <rect x="1580" y="320" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="1650" y="344" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">kqueue-sys</text>
+  <rect x="3110" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="3180" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">lazy_static</text>
+  <rect x="3280" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="3350" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">libc</text>
+  <rect x="3450" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="3520" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">lock_api</text>
+  <rect x="3620" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="3690" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">log</text>
+  <rect x="1750" y="320" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="1820" y="344" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">md-5</text>
+  <rect x="3790" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="3860" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">memchr</text>
+  <rect x="3960" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="4030" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">mio</text>
+  <rect x="1240" y="140" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="1310" y="164" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">notify</text>
+  <rect x="4130" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="4200" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">notify-types</text>
+  <rect x="4300" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="4370" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">num-conv</text>
+  <rect x="1410" y="140" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="1480" y="164" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">once_cell</text>
+  <rect x="1920" y="320" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="1990" y="344" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">opaque-debug</text>
+  <rect x="1580" y="140" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="1650" y="164" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">parking_lot</text>
+  <rect x="4470" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="4540" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">parking_lot_core</text>
+  <rect x="1750" y="140" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="1820" y="164" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">password-hash</text>
+  <rect x="4640" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="4710" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">percent-encoding</text>
+  <rect x="4810" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="4880" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">phf</text>
+  <rect x="2090" y="320" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="2160" y="344" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">phf_shared</text>
+  <rect x="4980" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="5050" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">pin-project-lite</text>
+  <rect x="5150" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="5220" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">pluralizer</text>
+  <rect x="5320" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="5390" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">polyval</text>
+  <rect x="5490" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="5560" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">postgres-protocol</text>
+  <rect x="5660" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="5730" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">postgres-types</text>
+  <rect x="5830" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="5900" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">powerfmt</text>
+  <rect x="6000" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="6070" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">proc-macro2</text>
+  <rect x="6170" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="6240" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">quote</text>
+  <rect x="1920" y="140" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="1990" y="164" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">rand</text>
+  <rect x="6340" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="6410" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">rand_core</text>
+  <rect x="2260" y="320" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="2330" y="344" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">redox_syscall</text>
+  <rect x="2090" y="140" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="2160" y="164" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">regex</text>
+  <rect x="6510" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="6580" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">regex-automata</text>
+  <rect x="6680" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="6750" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">regex-syntax</text>
+  <rect x="50" y="50" width="140" height="40" rx="6" ry="6"
+        fill="#a8d5e5" stroke="#1a73e8" stroke-width="2" />
+  <text x="120" y="74" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">rwf</text>
+  <rect x="2260" y="140" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="2330" y="164" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">rwf-macros</text>
+  <rect x="2430" y="320" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="2500" y="344" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">same-file</text>
+  <rect x="2600" y="320" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="2670" y="344" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">scopeguard</text>
+  <rect x="2430" y="140" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="2500" y="164" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">serde</text>
+  <rect x="6850" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="6920" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">serde_core</text>
+  <rect x="2770" y="320" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="2840" y="344" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">serde_derive</text>
+  <rect x="2600" y="140" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="2670" y="164" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">serde_json</text>
+  <rect x="7020" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="7090" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">serde_spanned</text>
+  <rect x="2770" y="140" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="2840" y="164" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">sha1</text>
+  <rect x="2940" y="320" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="3010" y="344" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">sha2</text>
+  <rect x="50" y="410" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="120" y="434" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">siphasher</text>
+  <rect x="3110" y="320" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="3180" y="344" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">smallvec</text>
+  <rect x="7190" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="7260" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">socket2</text>
+  <rect x="3280" y="320" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="3350" y="344" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">stringprep</text>
+  <rect x="7360" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="7430" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">subtle</text>
+  <rect x="7530" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="7600" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">syn</text>
+  <rect x="2940" y="140" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="3010" y="164" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">thiserror</text>
+  <rect x="7700" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="7770" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">thiserror-impl</text>
+  <rect x="3110" y="140" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="3180" y="164" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">time</text>
+  <rect x="7870" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="7940" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">time-core</text>
+  <rect x="50" y="500" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="120" y="524" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">tinyvec</text>
+  <rect x="3280" y="140" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="3350" y="164" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">tokio</text>
+  <rect x="3450" y="140" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="3520" y="164" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">tokio-postgres</text>
+  <rect x="8040" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="8110" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">tokio-util</text>
+  <rect x="3620" y="140" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="3690" y="164" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">toml</text>
+  <rect x="8210" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="8280" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">toml_datetime</text>
+  <rect x="3790" y="140" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="3860" y="164" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">tracing</text>
+  <rect x="8380" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="8450" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">tracing-core</text>
+  <rect x="3960" y="140" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="4030" y="164" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">tracing-subscriber</text>
+  <rect x="220" y="410" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="290" y="434" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">typenum</text>
+  <rect x="390" y="410" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="460" y="434" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">unicode-bidi</text>
+  <rect x="3450" y="320" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="3520" y="344" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">unicode-ident</text>
+  <rect x="560" y="410" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="630" y="434" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">unicode-normalization</text>
+  <rect x="730" y="410" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="800" y="434" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">unicode-properties</text>
+  <rect x="3620" y="320" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="3690" y="344" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">universal-hash</text>
+  <rect x="4130" y="140" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="4200" y="164" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">uuid</text>
+  <rect x="8550" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="8620" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">walkdir</text>
+  <rect x="3790" y="320" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="3860" y="344" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">wasi</text>
+  <rect x="900" y="410" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="970" y="434" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">wasip2</text>
+  <rect x="8720" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="8790" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">whoami</text>
+  <rect x="3960" y="320" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="4030" y="344" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">winapi-util</text>
+  <rect x="4130" y="320" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="4200" y="344" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">windows-link</text>
+  <rect x="8890" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="8960" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">windows-sys</text>
+  <rect x="220" y="500" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="290" y="524" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">wit-bindgen</text>
+  <rect x="9060" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="9130" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">zeroize</text>
+  <rect x="9230" y="230" width="140" height="40" rx="6" ry="6"
+        fill="#e8f0fe" stroke="#70757a" stroke-width="1" />
+  <text x="9300" y="254" font-family="sans-serif" font-size="12"
+        text-anchor="middle" fill="#202124">zmij</text>
+</svg>

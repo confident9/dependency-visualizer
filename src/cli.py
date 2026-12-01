@@ -93,6 +93,22 @@ def _build_graph(cfg: AppConfig) -> DependencyGraph:
     )
 
 
+def _print_stage_3(graph: DependencyGraph) -> None:
+    """Выводит результаты построения графа зависимостей (Этап 3)."""
+    print("=== Этап 3: Построение графа зависимостей (DFS) ===")
+    print(f"Корневой пакет: {graph.root}")
+    print(f"Всего узлов в графе: {len(graph.nodes)}")
+    print(f"Узлы: {', '.join(sorted(graph.nodes))}")
+    print("Ребра графа:")
+    for src in sorted(graph.adjacency.keys()):
+        for dst in sorted(graph.adjacency[src]):
+            print(f"  {src} -> {dst}")
+    if graph.cycles:
+        print("Обнаруженные циклы:")
+        for c_src, c_dst in graph.cycles:
+            print(f"  [цикл] {c_src} -> {c_dst}")
+
+
 def run_stage_3(config_path: str) -> int:
     """Выполняет этап 3: построение графа зависимостей с помощью DFS.
 
@@ -104,23 +120,18 @@ def run_stage_3(config_path: str) -> int:
     """
     try:
         cfg = load_config(config_path)
-        print("=== Этап 3: Построение графа зависимостей (DFS) ===")
-        graph = _build_graph(cfg)
-        print(f"Корневой пакет: {graph.root}")
-        print(f"Всего узлов в графе: {len(graph.nodes)}")
-        print(f"Узлы: {', '.join(sorted(graph.nodes))}")
-        print("Ребра графа:")
-        for src in sorted(graph.adjacency.keys()):
-            for dst in sorted(graph.adjacency[src]):
-                print(f"  {src} -> {dst}")
-        if graph.cycles:
-            print("Обнаруженные циклы:")
-            for c_src, c_dst in graph.cycles:
-                print(f"  [цикл] {c_src} -> {c_dst}")
+        _print_stage_3(_build_graph(cfg))
         return SUCCESS_EXIT
     except Exception as err:
         print(f"Ошибка построения графа: {err}", file=sys.stderr)
         return FAILURE_EXIT
+
+
+def _print_stage_4(graph: DependencyGraph) -> None:
+    """Выводит порядок загрузки зависимостей (Этап 4)."""
+    print("=== Этап 4: Порядок загрузки зависимостей ===")
+    order = compute_loading_order(graph)
+    print(format_loading_order(order))
 
 
 def run_stage_4(config_path: str) -> int:
@@ -134,14 +145,22 @@ def run_stage_4(config_path: str) -> int:
     """
     try:
         cfg = load_config(config_path)
-        print("=== Этап 4: Порядок загрузки зависимостей ===")
-        graph = _build_graph(cfg)
-        order = compute_loading_order(graph)
-        print(format_loading_order(order))
+        _print_stage_4(_build_graph(cfg))
         return SUCCESS_EXIT
     except Exception as err:
         print(f"Ошибка вычисления порядка: {err}", file=sys.stderr)
         return FAILURE_EXIT
+
+
+def _print_stage_5(cfg: AppConfig, graph: DependencyGraph) -> None:
+    """Генерирует Graphviz DOT и SVG для построенного графа (Этап 5)."""
+    print("=== Этап 5: Визуализация графа (Graphviz / SVG) ===")
+    dot_path = os.path.splitext(cfg.output_file)[0] + ".dot"
+    msg = export_graph(graph, cfg.output_file, dot_path)
+    print(msg)
+    print(f"DOT файл сохранен: {dot_path}")
+    print("\nСодержимое DOT:")
+    print(generate_dot(graph))
 
 
 def run_stage_5(config_path: str) -> int:
@@ -155,14 +174,7 @@ def run_stage_5(config_path: str) -> int:
     """
     try:
         cfg = load_config(config_path)
-        print("=== Этап 5: Визуализация графа (Graphviz / SVG) ===")
-        graph = _build_graph(cfg)
-        dot_path = os.path.splitext(cfg.output_file)[0] + ".dot"
-        msg = export_graph(graph, cfg.output_file, dot_path)
-        print(msg)
-        print(f"DOT файл сохранен: {dot_path}")
-        print("\nСодержимое DOT:")
-        print(generate_dot(graph))
+        _print_stage_5(cfg, _build_graph(cfg))
         return SUCCESS_EXIT
     except Exception as err:
         print(f"Ошибка визуализации: {err}", file=sys.stderr)
@@ -178,19 +190,23 @@ def run_all_stages(config_path: str) -> int:
     Returns:
         Код возврата.
     """
-    stages = [
-        run_stage_1,
-        run_stage_2,
-        run_stage_3,
-        run_stage_4,
-        run_stage_5,
-    ]
-    for stage_fn in stages:
+    for stage_fn in (run_stage_1, run_stage_2):
         code = stage_fn(config_path)
         if code != SUCCESS_EXIT:
             return code
         print()
-    return SUCCESS_EXIT
+    try:
+        cfg = load_config(config_path)
+        graph = _build_graph(cfg)
+        _print_stage_3(graph)
+        print()
+        _print_stage_4(graph)
+        print()
+        _print_stage_5(cfg, graph)
+        return SUCCESS_EXIT
+    except Exception as err:
+        print(f"Ошибка выполнения этапов 3-5: {err}", file=sys.stderr)
+        return FAILURE_EXIT
 
 
 def parse_args(argv: Optional[List[str]] = None) -> argparse.Namespace:

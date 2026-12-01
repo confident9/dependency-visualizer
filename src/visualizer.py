@@ -146,17 +146,17 @@ def _render_svg_nodes(
         stroke = "#1a73e8" if is_root else "#70757a"
         weight = "2" if is_root else "1"
         elements.append(
-            f'  <rect x="{x}" y="{y}" width="{BOX_WIDTH}"\n'
-            f'        height="{BOX_HEIGHT}" rx="6" ry="6" '
-            f'fill="{fill}"\n'
-            f'        stroke="{stroke}" stroke-width="{weight}" />'
+            f'  <rect x="{x}" y="{y}" width="{BOX_WIDTH}" '
+            f'height="{BOX_HEIGHT}" rx="6" ry="6"\n'
+            f'        fill="{fill}" stroke="{stroke}" '
+            f'stroke-width="{weight}" />'
         )
         tx = x + BOX_WIDTH // HALF_DIVISOR
         ty = y + text_y_offset
         elements.append(
-            f'  <text x="{tx}" y="{ty}" font-family="sans-serif"\n'
-            f'        font-size="12" text-anchor="middle"\n'
-            f'        fill="#202124">{node}</text>'
+            f'  <text x="{tx}" y="{ty}" font-family="sans-serif" '
+            'font-size="12"\n'
+            f'        text-anchor="middle" fill="#202124">{node}</text>'
         )
     return elements
 
@@ -176,11 +176,10 @@ def _render_svg_edges(
                 cx1 = sx - CYCLE_CURVE_OFFSET
                 cy1 = (sy + dy) // HALF_DIVISOR
                 elements.append(
-                    f'  <path d="M {sx} {sy + half_h}\n'
-                    f'           Q {cx1} {cy1} {dx} {dy + half_h}"\n'
-                    '        fill="none" stroke="#d32f2f" '
-                    'stroke-width="1.5"\n'
-                    '        stroke-dasharray="4,4"\n'
+                    f'  <path d="M {sx} {sy + half_h} '
+                    f'Q {cx1} {cy1} {dx} {dy + half_h}" fill="none"\n'
+                    '        stroke="#d32f2f" stroke-width="1.5" '
+                    'stroke-dasharray="4,4"\n'
                     '        marker-end="url(#arrow-cycle)" />'
                 )
             else:
@@ -188,9 +187,9 @@ def _render_svg_edges(
                 x2, y2 = dx + half_w, dy
                 elements.append(
                     f'  <line x1="{x1}" y1="{y1}" '
-                    f'x2="{x2}" y2="{y2}"\n'
-                    '        stroke="#333333" stroke-width="1.5"\n'
-                    '        marker-end="url(#arrow)" />'
+                    f'x2="{x2}" y2="{y2}" stroke="#333333"\n'
+                    '        stroke-width="1.5" '
+                    'marker-end="url(#arrow)" />'
                 )
     return elements
 
